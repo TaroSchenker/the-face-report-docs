@@ -117,3 +117,15 @@ if os.environ.get("SPHINX_INTERSPHINX") == "1":
 
 copybutton_prompt_text = r">>> |\.\.\. |\$ "
 copybutton_prompt_is_regexp = True
+
+
+def _normalize_canonical_url(app, pagename, templatename, context, doctree):
+    """Strip /index.html from canonical URLs to match Cloudflare Pages clean directory URLs."""
+    pageurl = context.get("pageurl")
+    if isinstance(pageurl, str) and pageurl.endswith("/index.html"):
+        context["pageurl"] = pageurl[: -len("index.html")]
+
+
+def setup(app):
+    app.connect("html-page-context", _normalize_canonical_url, priority=900)
+
