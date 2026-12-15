@@ -1,0 +1,31 @@
+/* Clean subtle editorial polish on top of PyData Sphinx Theme */
+
+:root {
+  --pst-color-primary: #2563eb;
+  --pst-color-secondary: #0d9488;
+}
+
+.sd-card {
+  border-radius: 10px;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.sd-card:hover {
+  transform: translateY(-2px);
+}
+
+figure.align-center img,
+.gallery-img {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 6px;
+}
+
+.tfr-banner {
+  border-left: 4px solid #2563eb;
+  padding: 0.85rem 1.1rem;
+  border-radius: 6px;
+  background: rgba(37, 99, 235, 0.05);
+  margin: 1rem 0 1.4rem;
+}

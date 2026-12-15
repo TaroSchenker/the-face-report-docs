@@ -1,0 +1,9 @@
+sphinx>=8.0
+pydata-sphinx-theme>=0.16
+sphinx-copybutton>=0.5
+sphinx-design>=0.6
+pyarrow>=12.0
+matplotlib>=3.7
+numpy>=1.23
+git+https://github.com/TaroSchenker/face-proportions-stats.git@v1.1.0
+git+https://github.com/TaroSchenker/mpl-face-proportions.git@v1.0.0
